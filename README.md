@@ -1,25 +1,24 @@
-# FelipeBuilds — red/orange portfolio redesign
+# felipebuilds.dev
 
-Static HTML/CSS/JS. No build step, dependencies or external fonts.
+My personal portfolio and a place to showcase what I've been working on, from game development projects to programming experiments and localisation.
 
-## Preview
-Open `index.html`, or run `python -m http.server 8000` in this directory and visit http://localhost:8000.
+## About
 
-## Deploy safely
-Make a new branch of the existing GitHub repository. Copy the contents of this folder (not the folder itself) into the branch. Review changes before merging. Preserve your custom domain settings and any existing files you still need. `CNAME` is included. Nothing has been deployed by ChatGPT.
+I'm Felipe, an aspiring game developer based in Yorkshire, England. I'm particularly interested in gameplay programming, movement mechanics, physics and game design.
 
-## Structure
-- `index.html`, `projects.html`, `localisation.html`: replacements for the three existing pages.
-- `about.html`, `notes.html`, `contact.html`: separate pages from the approved design concepts.
-- `project-*.html`: four standalone project overviews replacing modal details.
-- `style.css`: shared responsive design; `script.js`: project filters and translation deep links.
-- `assets/`: approved concept-art crops, abstract Planetarium artwork and a hand-traced approximation of your FC logo.
+A lot of my projects revolve around experimenting with existing game mechanics, understanding how they work and recreating them myself. I'm especially interested in FPS movement and how seemingly small changes to mechanics can affect the overall feel of a game.
 
-## Before publishing
-- Swap all concept-art project thumbnails for real gameplay captures. The current captions explicitly mark them as concept art. The hero is decorative artwork from the approved mockup.
-- Replace the approximate vector logo with your original vector or transparent PNG if available.
-- Review paraphrased project and localisation copy; existing example code is marked illustrative, not verified source.
-- Add specific project repository URLs and playable builds when available. The original source only had placeholders or a GitHub profile URL.
-- The Notes page links to existing project overviews, not invented published articles.
-- The previous light mode was replaced with the single approved dark palette; About/Contact/Skills homepage anchors remain available.
-- The public repository source was inspected via the web; the live domain could not be retrieved and this is a standalone rebuild rather than a byte-for-byte patch.
+## The portfolio
+
+The website contains a collection of my personal projects, game jam submissions, technical experiments and English/Portuguese localisation work.
+
+I also wanted the website itself to have some personality rather than follow the usual developer portfolio aesthetic. Its visual direction is heavily inspired by Cruelty Squad, alongside retro game interfaces and experimental graphic design.
+
+The site is built using HTML, CSS and JavaScript and hosted through GitHub Pages.
+
+I'll continue updating it as I work on new projects, explore different areas of game development and improve my existing work.
+
+## Links
+
+- [Portfolio](https://felipebuilds.dev)
+- [GitHub](https://github.com/Felipe-builds)
