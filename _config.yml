@@ -1,0 +1,26 @@
+title: Felipe Costa
+url: https://felipebuilds.dev
+baseurl: ""
+lang: en-GB
+description: Game development, design, experiments and writing by Felipe Costa.
+timezone: Europe/London
+markdown: kramdown
+highlighter: rouge
+permalink: /journal/:year/:month/:day/:title/
+plugins:
+  - jekyll-feed
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - project-template.md
+  - .gitignore
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: article
+      nav: journal
+      entry_type: Article

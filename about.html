@@ -1,91 +1,64 @@
-<!DOCTYPE html>
-<html lang="en">
-    <head>
-        <meta charset="utf-8">
-        <meta content="width=device-width, initial-scale=1" name="viewport">
-        <title>About — Felipe Costa</title>
-        <meta content="About Felipe Costa, a games development student interested in movement, physics and game design." name="description">
-        <meta content="#26060b" name="theme-color">
-        <link href="favicon.svg" rel="icon" type="image/svg+xml">
-        <link href="style.css" rel="stylesheet">
-        <script defer src="script.js"></script>
-    </head>
-    <body>
-        <a class="skip" href="#main">Skip to content</a>
-        <header class="topbar">
-            <a class="brand" href="index.html">
-                <img alt="" src="logo.svg">
-                <span>FELIPEBUILDS.DEV</span>
-            </a>
-            <nav aria-label="Main navigation" class="nav">
-                <a href="index.html">Home</a>
-                <a href="projects.html">Work</a>
-                <a aria-current="page" href="about.html">About</a>
-                <a href="notes.html">Notes</a>
-                <a href="localisation.html">Localisation</a>
-                <a href="contact.html">Contact</a>
-            </nav>
-        </header>
-        <main id="main">
-            <header class="page-head">
-                <h1>About</h1>
-                <p>Gameplay programming, movement systems and the mechanics of games.</p>
-            </header>
-            <section class="section">
-                <div class="section-head">
-                    <h2>Who I am</h2>
-                </div>
-                <div class="split">
-                    <div>
-                        <p>I’m a games developer focused on the mechanics layer: movement, physics fidelity and game feel. I’m studying Games Development (Level 3) at Leeds City College.</p>
-                        <p>I work on solo projects and game jams, including a Quake Live-inspired FPS, a CS:S movement controller and a modular weapon system.</p>
-                        <p>Outside development, I fence, take photographs and enjoy fashion and design. I’m a native speaker of Portuguese and English, and I also speak some French.</p>
-                    </div>
-                    <div class="panel texture">
-                        <h3>Background</h3>
-                        <p>Yorkshire, England<br>Games Development / Level 3<br>Primary engine / Godot 4</p>
-                        <div class="actions">
-                            <a class="btn primary" href="projects.html">View my work <span aria-hidden="true">↗</span></a>
-                        </div>
-                    </div>
-                </div>
-            </section>
-            <section class="section" id="skills">
-                <div class="section-head">
-                    <h2>Toolkit</h2>
-                </div>
-                <ul class="skill-list">
-                    <li>Godot 4</li>
-                    <li>GDScript</li>
-                    <li>Unreal Engine 5.4</li>
-                    <li>Blueprints / visual scripting</li>
-                    <li>FPS game design</li>
-                    <li>Physics systems</li>
-                    <li>Modular weapon systems</li>
-                    <li>Git &amp; GitHub</li>
-                    <li>Level design</li>
-                    <li>HTML &amp; CSS</li>
-                    <li>JavaScript</li>
-                    <li>Python</li>
-                </ul>
-            </section>
-            <section class="section">
-                <div class="section-head">
-                    <h2>Interests</h2>
-                </div>
-                <div class="tags">
-                    <span>Game design</span>
-                    <span>Fencing</span>
-                    <span>Photography</span>
-                    <span>Fashion</span>
-                    <span>Physics</span>
-                    <span>Programming</span>
-                </div>
-            </section>
-        </main>
-        <footer>
-            <span>© Felipe Costa / Yorkshire, UK</span>
-            <a href="index.html">FELIPEBUILDS.DEV</a>
-        </footer>
-    </body>
-</html>
+---
+layout: default
+nav: about
+title: About
+description: Background, interests and skills in game development, design and localisation.
+permalink: /about.html
+---
+<header class="page-head">
+    <h1>About</h1>
+    <p>Game development, design and the study of games.</p>
+</header>
+<section class="section">
+    <div class="section-head">
+        <h2>Who I am</h2>
+    </div>
+    <div class="split">
+        <div>
+            <p>I’m a games developer interested in both the technical and creative sides of games, particularly mechanics, systems and game feel. I’m studying Games Development (Level 3) at Leeds City College.</p>
+            <p>I work on solo projects and game jams, including a Quake Live-inspired FPS, a CS:S movement controller and a modular weapon system.</p>
+            <p>Outside development, I fence, take photographs and enjoy fashion and design. I’m a native speaker of Portuguese and English, and I also speak some French.</p>
+        </div>
+        <div class="panel texture">
+            <h3>Background</h3>
+            <p>Yorkshire, England<br>Games Development / Level 3<br>Primary engine / Godot 4</p>
+            <div class="actions">
+                <a class="btn primary" href="{{ '/projects.html' | relative_url }}">View my work <span aria-hidden="true">↗</span></a>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="section" id="skills">
+    <div class="section-head">
+        <h2>Toolkit</h2>
+    </div>
+    <ul class="skill-list">
+        <li>Godot 4</li>
+        <li>GDScript</li>
+        <li>Unreal Engine 5.4</li>
+        <li>Blueprints / visual scripting</li>
+        <li>FPS game design</li>
+        <li>Physics systems</li>
+        <li>Modular weapon systems</li>
+        <li>Git &amp; GitHub</li>
+        <li>Level design</li>
+        <li>HTML &amp; CSS</li>
+        <li>JavaScript</li>
+        <li>Python</li>
+    </ul>
+</section>
+<section class="section">
+    <div class="section-head">
+        <h2>Interests</h2>
+    </div>
+    <div class="tags">
+        <span>Game design</span>
+            <span>Game analysis</span>
+            <span>Ludology</span>
+        <span>Fencing</span>
+        <span>Photography</span>
+        <span>Fashion</span>
+        <span>Physics</span>
+        <span>Programming</span>
+    </div>
+</section>

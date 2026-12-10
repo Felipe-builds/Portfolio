@@ -1,0 +1,8 @@
+<article class="project-card">
+    <a href="{{ include.project.url | relative_url }}" aria-label="Explore {{ include.project.title | escape }}">
+        {% include project-image.html project=include.project %}
+    </a>
+    <h3><a class="title-link" href="{{ include.project.url | relative_url }}">{{ include.project.title | escape }} <span aria-hidden="true" class="arrow">↗</span></a></h3>
+    <div class="meta">{{ include.project.disciplines | join: ' / ' | escape }}</div>
+    <p>{{ include.project.summary | escape }}</p>
+</article>
