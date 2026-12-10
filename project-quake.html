@@ -1,10 +1,77 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Quake Live Remake — Felipe Costa</title><meta name="description" content="Felipe Costa — gameplay programming, movement systems and game localisation."><meta name="theme-color" content="#26060b"><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css"><script src="script.js" defer></script></head>
-<body><a class="skip" href="#main">Skip to content</a><header class="topbar"><a class="brand" href="index.html"><img src="assets/logo.svg" alt=""><span>FELIPEBUILDS.DEV</span></a><nav class="nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="projects.html" aria-current="page">Work</a><a href="about.html">About</a><a href="notes.html">Notes</a><a href="localisation.html">Localisation</a><a href="contact.html">Contact</a></nav></header><main id="main"><section class="section"><a class="meta" href="projects.html">← All projects</a><div class="split" style="margin-top:1rem"><div><div class="eyebrow">Solo / FPS</div><h1 class="detail-title">Quake Live Remake</h1><p>A single-player FPS rebuilt from scratch around Quake Live’s movement and game feel.</p><div class="tags"><span>Godot 4</span><span>GDScript</span><span>Physics Systems</span><span>FPS Design</span></div><div class="actions"><a class="btn primary" href="https://github.com/Felipe-builds">GitHub profile <span aria-hidden="true">↗</span></a></div><p class="small">Playable demo not yet linked.</p></div><figure class="media detail-media"><img src="assets/quake.webp" alt="Abstract concept artwork for Quake Live Remake" loading="lazy"><figcaption>Concept art / not gameplay</figcaption></figure></div></section><section class="section"><div class="section-head"><h2>Overview</h2></div><div class="split"><div class="detail-copy"><p>Built in Godot 4, the project explores bunny hopping, strafe-jumping and surf ramp physics. The focus is on getting the movement mechanics right before building content around them.</p></div><div class="panel"><h3>Features</h3><ul><li>Bunny hopping</li><li>Strafe-jumping</li><li>Surf ramp physics</li></ul></div></div></section><section class="section"><div class="section-head"><h2>Code sample</h2></div><p class="small">Illustrative snippet from the previous portfolio; not verified against the game repository.</p><pre class="code"><code>func _physics_process(delta):
-    var wish_dir = get_wish_direction()
-    if is_on_floor():
-        apply_ground_friction(delta)
-        accelerate(wish_dir, GROUND_ACCEL, delta)
-    else:
-        air_accelerate(wish_dir, AIR_ACCEL, delta)
-    move_and_slide()</code></pre></section></main><footer><span>© Felipe Costa / Yorkshire, UK</span><a href="index.html">FELIPEBUILDS.DEV</a></footer></body></html>
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta content="width=device-width, initial-scale=1" name="viewport">
+        <title>Quake Live Remake — Felipe Costa</title>
+        <meta content="A Godot 4 FPS project exploring Quake Live movement, bunny hopping and surf physics." name="description">
+        <meta content="#26060b" name="theme-color">
+        <link href="favicon.svg" rel="icon" type="image/svg+xml">
+        <link href="style.css" rel="stylesheet">
+        <script defer src="script.js"></script>
+    </head>
+    <body>
+        <a class="skip" href="#main">Skip to content</a>
+        <header class="topbar">
+            <a class="brand" href="index.html">
+                <img alt="" src="logo.svg">
+                <span>FELIPEBUILDS.DEV</span>
+            </a>
+            <nav aria-label="Main navigation" class="nav">
+                <a href="index.html">Home</a>
+                <a aria-current="page" href="projects.html">Work</a>
+                <a href="about.html">About</a>
+                <a href="notes.html">Notes</a>
+                <a href="localisation.html">Localisation</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </header>
+        <main id="main">
+            <section class="section">
+                <a class="meta" href="projects.html">← All projects</a>
+                <div class="split space-above">
+                    <div>
+                        <div class="eyebrow">Solo / FPS</div>
+                        <h1 class="detail-title">Quake Live Remake</h1>
+                        <p>A single-player FPS rebuilt from scratch around Quake Live’s movement and game feel.</p>
+                        <div class="tags">
+                            <span>Godot 4</span>
+                            <span>GDScript</span>
+                            <span>Physics Systems</span>
+                            <span>FPS Design</span>
+                        </div>
+                        <div class="actions">
+                            <a class="btn primary" href="https://github.com/Felipe-builds">GitHub profile <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </div>
+                    <figure class="media detail-media">
+                        <img alt="Abstract concept artwork for Quake Live Remake" loading="lazy" src="art-quake.webp">
+                        <figcaption>Concept art / not gameplay</figcaption>
+                    </figure>
+                </div>
+            </section>
+            <section class="section">
+                <div class="section-head">
+                    <h2>Overview</h2>
+                </div>
+                <div class="split">
+                    <div class="detail-copy">
+                        <p>Built in Godot 4, the project explores bunny hopping, strafe-jumping and surf ramp physics. The focus is on getting the movement mechanics right before building content around them.</p>
+                    </div>
+                    <div class="panel">
+                        <h3>Features</h3>
+                        <ul>
+                            <li>Bunny hopping</li>
+                            <li>Strafe-jumping</li>
+                            <li>Surf ramp physics</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer>
+            <span>© Felipe Costa / Yorkshire, UK</span>
+            <a href="index.html">FELIPEBUILDS.DEV</a>
+        </footer>
+    </body>
+</html>

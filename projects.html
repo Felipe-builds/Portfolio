@@ -1,3 +1,136 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Projects — Felipe Costa</title><meta name="description" content="Felipe Costa — gameplay programming, movement systems and game localisation."><meta name="theme-color" content="#26060b"><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css"><script src="script.js" defer></script></head>
-<body><a class="skip" href="#main">Skip to content</a><header class="topbar"><a class="brand" href="index.html"><img src="assets/logo.svg" alt=""><span>FELIPEBUILDS.DEV</span></a><nav class="nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="projects.html" aria-current="page">Work</a><a href="about.html">About</a><a href="notes.html">Notes</a><a href="localisation.html">Localisation</a><a href="contact.html">Contact</a></nav></header><main id="main"><header class="page-head"><h1>Projects</h1><p>Games, prototypes and systems I’ve built.</p></header><div class="project-layout"><aside class="filters" aria-label="Filter projects"><h2>Filters</h2><button type="button" class="filter" data-filter="all" aria-pressed="true">All (4)</button><button type="button" class="filter" data-filter="games" aria-pressed="false">Games (3)</button><button type="button" class="filter" data-filter="systems" aria-pressed="false">Systems (1)</button><button type="button" class="filter" data-filter="movement" aria-pressed="false">Movement (2)</button><button type="button" class="filter" data-filter="jams" aria-pressed="false">Game jams (2)</button></aside><div><p class="meta" id="filter-count" aria-live="polite">4 projects</p><div class="project-list"><article class="project-row" data-category="games movement"><a href="project-quake.html" aria-label="Explore Quake Live Remake"><figure class="media "><img src="assets/quake.webp" alt="Abstract concept artwork for Quake Live Remake" loading="lazy"><figcaption>Concept art / not gameplay</figcaption></figure></a><div class="copy"><div class="eyebrow">Project / 01 · Solo / FPS</div><h3><a href="project-quake.html">Quake Live Remake</a></h3><div class="tags"><span>Godot 4</span><span>GDScript</span><span>Physics Systems</span><span>FPS Design</span></div><p>A single-player FPS rebuilt from scratch around Quake Live’s movement and game feel.</p><div class="actions"><a class="btn primary" href="project-quake.html">View project <span aria-hidden="true">↗</span></a></div></div></article><article class="project-row" data-category="systems movement"><a href="project-movement.html" aria-label="Explore CS:S Movement Controller"><figure class="media "><img src="assets/movement.webp" alt="Abstract concept artwork for CS:S Movement Controller" loading="lazy"><figcaption>Concept art / not gameplay</figcaption></figure></a><div class="copy"><div class="eyebrow">Project / 02 · System / Movement</div><h3><a href="project-movement.html">CS:S Movement Controller</a></h3><div class="tags"><span>Godot 4</span><span>GDScript</span><span>Physics</span><span>Movement Tech</span></div><p>Recreating Counter-Strike: Source movement in Godot 4.</p><div class="actions"><a class="btn primary" href="project-movement.html">View project <span aria-hidden="true">↗</span></a></div></div></article><article class="project-row" data-category="games jams"><a href="project-wizard.html" aria-label="Explore Metal Wizard"><figure class="media "><img src="assets/wizard.webp" alt="Abstract concept artwork for Metal Wizard" loading="lazy"><figcaption>Concept art / not gameplay</figcaption></figure></a><div class="copy"><div class="eyebrow">Project / 03 · Game jam</div><h3><a href="project-wizard.html">Metal Wizard</a></h3><div class="tags"><span>Godot 4</span><span>GDScript</span><span>Physics</span><span>Game Jam</span></div><p>A wizard flings scrap metal using telekinesis in a post-apocalyptic wasteland.</p><div class="actions"><a class="btn primary" href="project-wizard.html">View project <span aria-hidden="true">↗</span></a></div></div></article><article class="project-row" data-category="games jams"><a href="project-planet.html" aria-label="Explore Planetarium"><figure class="media "><img src="assets/planet.webp" alt="Abstract concept artwork for Planetarium" loading="lazy"><figcaption>Concept art / not gameplay</figcaption></figure></a><div class="copy"><div class="eyebrow">Project / 04 · Game jam</div><h3><a href="project-planet.html">Planetarium</a></h3><div class="tags"><span>Godot 4</span><span>GDScript</span><span>God Game</span><span>Game Jam</span></div><p>A god-game about adaptation, civilisation and survival.</p><div class="actions"><a class="btn primary" href="project-planet.html">View project <span aria-hidden="true">↗</span></a></div></div></article></div></div></div></main><footer><span>© Felipe Costa / Yorkshire, UK</span><a href="index.html">FELIPEBUILDS.DEV</a></footer></body></html>
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta content="width=device-width, initial-scale=1" name="viewport">
+        <title>Projects — Felipe Costa</title>
+        <meta content="Games, game jam projects and movement experiments by Felipe Costa." name="description">
+        <meta content="#26060b" name="theme-color">
+        <link href="favicon.svg" rel="icon" type="image/svg+xml">
+        <link href="style.css" rel="stylesheet">
+        <script defer src="script.js"></script>
+    </head>
+    <body>
+        <a class="skip" href="#main">Skip to content</a>
+        <header class="topbar">
+            <a class="brand" href="index.html">
+                <img alt="" src="logo.svg">
+                <span>FELIPEBUILDS.DEV</span>
+            </a>
+            <nav aria-label="Main navigation" class="nav">
+                <a href="index.html">Home</a>
+                <a aria-current="page" href="projects.html">Work</a>
+                <a href="about.html">About</a>
+                <a href="notes.html">Notes</a>
+                <a href="localisation.html">Localisation</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </header>
+        <main id="main">
+            <header class="page-head">
+                <h1>Projects</h1>
+                <p>Games, prototypes and systems I’ve built.</p>
+            </header>
+            <div class="project-layout">
+                <aside aria-label="Filter projects" class="filters"><h2>Filters</h2><button aria-pressed="true" class="filter" data-filter="all" type="button">All (4)</button><button aria-pressed="false" class="filter" data-filter="games" type="button">Games (3)</button><button aria-pressed="false" class="filter" data-filter="systems" type="button">Systems (1)</button><button aria-pressed="false" class="filter" data-filter="movement" type="button">Movement (2)</button><button aria-pressed="false" class="filter" data-filter="jams" type="button">Game jams (2)</button></aside>
+                <div>
+                    <p aria-live="polite" class="meta" id="filter-count">4 projects</p>
+                    <div class="project-list">
+                        <article class="project-row" data-category="games movement">
+                            <a aria-label="Explore Quake Live Remake" href="project-quake.html">
+                                <figure class="media">
+                                    <img alt="Abstract concept artwork for Quake Live Remake" loading="lazy" src="art-quake.webp">
+                                    <figcaption>Concept art / not gameplay</figcaption>
+                                </figure>
+                            </a>
+                            <div class="copy">
+                                <div class="eyebrow">Project / 01 · Solo / FPS</div>
+                                <h3><a href="project-quake.html">Quake Live Remake</a></h3>
+                                <div class="tags">
+                                    <span>Godot 4</span>
+                                    <span>GDScript</span>
+                                    <span>Physics Systems</span>
+                                    <span>FPS Design</span>
+                                </div>
+                                <p>A single-player FPS rebuilt from scratch around Quake Live’s movement and game feel.</p>
+                                <div class="actions">
+                                    <a class="btn primary" href="project-quake.html">View project <span aria-hidden="true">↗</span></a>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="project-row" data-category="systems movement">
+                            <a aria-label="Explore CS:S Movement Controller" href="project-movement.html">
+                                <figure class="media">
+                                    <img alt="Abstract concept artwork for CS:S Movement Controller" loading="lazy" src="art-movement.webp">
+                                    <figcaption>Concept art / not gameplay</figcaption>
+                                </figure>
+                            </a>
+                            <div class="copy">
+                                <div class="eyebrow">Project / 02 · System / Movement</div>
+                                <h3><a href="project-movement.html">CS:S Movement Controller</a></h3>
+                                <div class="tags">
+                                    <span>Godot 4</span>
+                                    <span>GDScript</span>
+                                    <span>Physics</span>
+                                    <span>Movement Tech</span>
+                                </div>
+                                <p>Recreating Counter-Strike: Source movement in Godot 4.</p>
+                                <div class="actions">
+                                    <a class="btn primary" href="project-movement.html">View project <span aria-hidden="true">↗</span></a>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="project-row" data-category="games jams">
+                            <a aria-label="Explore Metal Wizard" href="project-wizard.html">
+                                <figure class="media">
+                                    <img alt="Abstract concept artwork for Metal Wizard" loading="lazy" src="art-wizard.webp">
+                                    <figcaption>Concept art / not gameplay</figcaption>
+                                </figure>
+                            </a>
+                            <div class="copy">
+                                <div class="eyebrow">Project / 03 · Game jam</div>
+                                <h3><a href="project-wizard.html">Metal Wizard</a></h3>
+                                <div class="tags">
+                                    <span>Godot 4</span>
+                                    <span>GDScript</span>
+                                    <span>Physics</span>
+                                    <span>Game Jam</span>
+                                </div>
+                                <p>A wizard flings scrap metal using telekinesis in a post-apocalyptic wasteland.</p>
+                                <div class="actions">
+                                    <a class="btn primary" href="project-wizard.html">View project <span aria-hidden="true">↗</span></a>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="project-row" data-category="games jams">
+                            <a aria-label="Explore Planetarium" href="project-planet.html">
+                                <figure class="media">
+                                    <img alt="Abstract concept artwork for Planetarium" loading="lazy" src="art-planet.webp">
+                                    <figcaption>Concept art / not gameplay</figcaption>
+                                </figure>
+                            </a>
+                            <div class="copy">
+                                <div class="eyebrow">Project / 04 · Game jam</div>
+                                <h3><a href="project-planet.html">Planetarium</a></h3>
+                                <div class="tags">
+                                    <span>Godot 4</span>
+                                    <span>GDScript</span>
+                                    <span>God Game</span>
+                                    <span>Game Jam</span>
+                                </div>
+                                <p>A god-game about adaptation, civilisation and survival.</p>
+                                <div class="actions">
+                                    <a class="btn primary" href="project-planet.html">View project <span aria-hidden="true">↗</span></a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <footer>
+            <span>© Felipe Costa / Yorkshire, UK</span>
+            <a href="index.html">FELIPEBUILDS.DEV</a>
+        </footer>
+    </body>
+</html>
