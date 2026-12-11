@@ -1,0 +1,60 @@
+<header class="page-head">
+    <h1>Journal</h1>
+    <p>Development logs, game design, analysis, experiments and everything in between.</p>
+</header>
+{% assign projects = site.pages | where: 'kind', 'project' | sort: 'order' %}
+<section class="section journal-archive" data-filter-region data-item-label="entry">
+    {% if site.posts.size > 0 %}
+    <div class="journal-controls" data-filter-controls hidden>
+        <label>Search<input type="search" data-filter-search placeholder="Title, topic or text"></label>
+        <label>Discipline
+            <select data-filter-key="discipline">
+                <option value="all">All disciplines</option>
+                {% for discipline in site.data.disciplines %}<option value="{{ discipline | slugify }}">{{ discipline | escape }}</option>{% endfor %}
+            </select>
+        </label>
+        <label>Project
+            <select data-filter-key="project">
+                <option value="all">All projects</option>
+                <option value="general">General writing</option>
+                {% for project in projects %}<option value="{{ project.project_id | escape }}">{{ project.title | escape }}</option>{% endfor %}
+            </select>
+        </label>
+        <label>Entry type
+            <select data-filter-key="type">
+                <option value="all">All types</option>
+                {% assign types = site.posts | map: 'entry_type' | uniq | sort %}
+                {% for type in types %}<option value="{{ type | slugify }}">{{ type | escape }}</option>{% endfor %}
+            </select>
+        </label>
+        <button class="btn" type="button" data-filter-reset>Reset</button>
+    </div>
+    <p class="meta space-below" data-filter-count aria-live="polite">{{ site.posts.size }} entries</p>
+    <div class="journal-list">
+        {% for post in site.posts %}
+        {% include entry-card.html post=post %}
+        {% endfor %}
+    </div>
+    <p class="empty-state" data-filter-empty hidden>No entries match these filters.</p>
+    {% else %}
+    <p class="empty-state">No entries published yet.</p>
+    {% endif %}
+    <div class="actions"><a class="btn" href="{{ '/feed.xml' | relative_url }}">RSS feed ↗</a></div>
+</section>
+<section class="section">
+    <div class="section-head"><h2>Project journals</h2></div>
+    <div class="journal-projects">
+        {% for project in projects %}
+        <a class="panel" href="{{ project.url | relative_url }}#devlog">
+            <h3>{{ project.title | escape }}</h3>
+            {% assign total = 0 %}
+            {% for post in site.posts %}
+            {% if post.projects contains project.project_id %}
+            {% assign total = total | plus: 1 %}
+            {% endif %}
+            {% endfor %}
+            <span class="meta">{{ total }} {% if total == 1 %}entry{% else %}entries{% endif %} ↗</span>
+        </a>
+        {% endfor %}
+    </div>
+</section>

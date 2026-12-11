@@ -1,0 +1,23 @@
+{% assign entry = include.post %}
+{% assign projects = site.pages | where: 'kind', 'project' %}
+<article class="journal-entry" data-filter-item
+    data-discipline="{% for discipline in entry.disciplines %}{{ discipline | slugify }} {% endfor %}"
+    data-project="{% for project in entry.projects %}{{ project | escape }} {% else %}general{% endfor %}"
+    data-type="{{ entry.entry_type | default: 'Article' | slugify }}"
+    data-search="{{ entry.content | strip_html | normalize_whitespace | escape }}">
+    <div class="entry-meta">
+        <time datetime="{{ entry.date | date_to_xmlschema }}">{{ entry.date | date: '%d %b %Y' }}</time>
+        <span>{{ entry.entry_type | default: 'Article' | escape }}</span>
+        {% assign minutes = entry.content | strip_html | number_of_words | plus: 199 | divided_by: 200 %}
+        <span>{{ minutes | at_least: 1 }} min read</span>
+    </div>
+    <h3><a href="{{ entry.url | relative_url }}">{{ entry.title | escape }} <span class="arrow" aria-hidden="true">↗</span></a></h3>
+    <p>{{ entry.description | default: entry.excerpt | strip_html | truncatewords: 40 | escape }}</p>
+    <div class="entry-topics">
+        {% for id in entry.projects %}
+            {% assign project = projects | where: 'project_id', id | first %}
+            {% if project %}<a href="{{ project.url | relative_url }}">{{ project.title | escape }}</a>{% endif %}
+        {% endfor %}
+        {% for discipline in entry.disciplines %}<span>{{ discipline | escape }}</span>{% endfor %}
+    </div>
+</article>

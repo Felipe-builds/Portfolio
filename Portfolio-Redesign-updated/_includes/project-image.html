@@ -1,0 +1,4 @@
+<figure class="media{% if include.detail %} detail-media{% endif %}">
+    <img src="{{ include.project.image | relative_url }}" alt="Abstract concept artwork for {{ include.project.title | escape }}"{% unless include.detail %} loading="lazy"{% endunless %}>
+    <figcaption>Concept art / not gameplay</figcaption>
+</figure>
