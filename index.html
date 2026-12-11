@@ -27,7 +27,7 @@ permalink: /
 <section class="section" id="projects">
     <div class="section-head">
         <h2>Selected work</h2>
-        <span class="meta">{{ site.pages | where: 'kind', 'project' | size }} projects</span>
+        <span class="meta">{{ site.pages | where: 'kind', 'project' | size }} projects in portfolio</span>
     </div>
     <div class="projects-home">
         {% assign featured = site.pages | where: 'kind', 'project' | where: 'featured', true | sort: 'order' %}
@@ -65,8 +65,10 @@ permalink: /
             </div>
         </div>
         <div>
-            <p>I’m interested in how games work, how players experience them and how design decisions shape that experience.</p>
-            <a class="btn" href="{{ '/journal.html' | relative_url }}">Journal <span aria-hidden="true">↗</span></a>
+            <p>The journal brings together development notes and analysis of games, their design and how they are experienced.</p>
+            <div class="actions">
+                <a class="btn" href="{{ '/journal.html' | relative_url }}">Journal <span aria-hidden="true">↗</span></a>
+            </div>
         </div>
     </div>
 </section>
@@ -94,7 +96,7 @@ permalink: /
         <h2>Contact</h2>
     </div>
     <div class="contact-list">
-        <a href="mailto:felipe@francodacosta.com">Email<span aria-hidden="true">↗</span></a>
+        <span class="contact-email">felipe@francodacosta.com</span>
         <a href="https://github.com/Felipe-builds">GitHub<span aria-hidden="true">↗</span></a>
         <a href="https://www.linkedin.com/in/felipe-franco-da-costa-ab75b3418/">LinkedIn<span aria-hidden="true">↗</span></a>
     </div>

@@ -708,110 +708,6 @@ footer a {
     }
 }
 
-@media (max-width: 600px) {
-    body {
-        font-size: 15px;
-    }
-
-    .brand img {
-        width: 44px;
-        height: 38px;
-    }
-
-    .nav {
-        gap: .1rem;
-        font-size: .76rem;
-    }
-
-    .nav a {
-        padding: .4rem;
-    }
-
-    .hero {
-        grid-template-columns: 1fr;
-    }
-
-    .hero-copy {
-        padding: 1.25rem;
-    }
-
-    .hero-copy h1 {
-        font-size: clamp(3.8rem, 15vw, 6rem);
-    }
-
-    .hero-art {
-        min-height: 210px;
-        order: 2;
-        background-color: var(--panel);
-    }
-
-    .hero-art::after {
-        background: linear-gradient(180deg, var(--ink), transparent 17%);
-    }
-
-    .projects-home, .split, .language-grid, .project-row {
-        grid-template-columns: 1fr;
-    }
-
-    .project-row .media img {
-        min-height: 0;
-        height: auto;
-    }
-
-    .section-head {
-        gap: .5rem;
-        flex-wrap: wrap;
-    }
-
-    .section-head .meta {
-        font-size: .7rem;
-    }
-
-    .translation summary {
-        grid-template-columns: 1fr auto;
-        gap: .5rem;
-    }
-
-    .translation summary > div:nth-child(2) {
-        grid-row: 2;
-        grid-column: 1;
-    }
-
-    .translation summary::after {
-        grid-row: 1 / span 2;
-        grid-column: 2;
-    }
-
-    .skill-list {
-        columns: 1;
-    }
-
-    .page-head h1 {
-        font-size: clamp(2.5rem, 11vw, 4.5rem);
-    }
-
-    footer {
-        padding: 1rem;
-    }
-
-    .filter {
-        font-size: .72rem;
-        padding: .4rem .55rem;
-    }
-
-    .section {
-        padding: 1rem;
-    }
-
-    .project-layout {
-        padding: .65rem;
-    }
-
-    .section-head h2 {
-        font-size: 2rem;
-    }
-}
-
 @media (prefers-reduced-motion: reduce) {
     html {
         scroll-behavior: auto;
@@ -1148,7 +1044,7 @@ footer a {
     height: 100%;
 }
 
-@media (min-width: 960px) {
+@media (min-width: 1101px) {
     .article-layout:has(.article-toc:not([hidden])) {
         grid-template-columns: minmax(170px, 240px) minmax(0, 1fr);
     }
@@ -1156,18 +1052,6 @@ footer a {
         position: sticky;
         top: 1rem;
     }
-}
-
-@media (max-width: 900px) {
-    .journal-controls { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .journal-controls label:first-child { grid-column: 1 / -1; }
-}
-
-@media (max-width: 600px) {
-    .journal-controls, .journal-projects, .journal-gallery { grid-template-columns: 1fr; }
-    .journal-controls label:first-child { grid-column: auto; }
-    .article-body { font-size: 1rem; }
-    .project-tabs { padding: .8rem; }
 }
 
 /* Tablet and phone layouts */
@@ -1345,7 +1229,7 @@ footer a {
     }
 
     .nav {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, max(104px, 30%)), 1fr));
     }
 
     .hero {
@@ -1407,6 +1291,8 @@ footer a {
         min-width: 1rem;
     }
 
+    .section-head .meta { font-size: .7rem; }
+
     .projects-home, .project-row, .split, .language-grid,
     .journal-projects, .journal-gallery, .journal-controls {
         grid-template-columns: minmax(0, 1fr);
@@ -1458,6 +1344,8 @@ footer a {
     .detail-title {
         font-size: clamp(2.3rem, 10vw, 4rem);
     }
+
+    .project-tabs { padding: .8rem; }
 
     .project-tabs, .article-navigation {
         display: grid;
@@ -1546,11 +1434,65 @@ footer a {
     footer a {
         border-top: 1px solid var(--line);
     }
-}
 
-@media (max-width: 350px) {
-    .nav {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+    /* Portrait hero: artwork and copy share a composition. */
+
+    .hero {
+        display: grid;
+        isolation: isolate;
+        grid-template-columns: minmax(0, 1fr);
+        min-height: 0;
+    }
+
+    .hero-art {
+        position: absolute;
+        inset: 0;
+        z-index: 0;
+        aspect-ratio: auto;
+        background-color: var(--ink);
+        --hero-art-height: clamp(300px, 90vw, 450px);
+        background-size: auto var(--hero-art-height);
+        background-position: 29% top;
+    }
+
+    .hero-art::after {
+        background:
+            linear-gradient(180deg, #26060b08, #26060b25 65px, #26060b9e calc(var(--hero-art-height) * .62), var(--ink) var(--hero-art-height)),
+            linear-gradient(90deg, #180308a8 0%, #26060b45 50%, transparent 90%);
+    }
+
+    .hero-copy {
+        z-index: 1;
+        align-self: end;
+        padding: clamp(7rem, 31vw, 12rem) 1rem 1.5rem;
+    }
+
+    .hero-copy h1 {
+        font-size: clamp(3.5rem, 15.5vw, 6rem);
+        line-height: .88;
+        text-shadow: 0 2px 14px #180308b3;
+    }
+
+    .hero-copy .subtitle {
+        font-size: clamp(1.25rem, 5.3vw, 1.65rem);
+        text-shadow: 0 1px 8px var(--deep);
+    }
+
+    .hero-copy p {
+        max-width: 38ch;
+    }
+
+    .hero-copy .actions {
+        gap: .5rem;
+    }
+
+    .hero-copy .actions .btn {
+        justify-content: center;
+        flex: 1 1 auto;
+    }
+
+    .project-card .media img {
+        aspect-ratio: 16 / 9;
     }
 }
 
@@ -1659,64 +1601,38 @@ footer a {
     }
 }
 
-/* Portrait hero: the artwork and copy share a single composition. */
 
+/* Portfolio refinements */
+#about .split { align-items: stretch; }
+#about .split > div { display: flex; flex-direction: column; align-items: flex-start; min-width: 0; }
+#about .split > div > .actions { margin-top: auto; padding-top: 1.1rem; }
+.about-prose { max-width: 78ch; margin-inline: auto; min-width: 0; }
+.about-prose p { line-height: 1.65; }
+.about-prose p + p { margin-top: .8rem; }
+.about-prose h2 { text-transform: none; font-size: clamp(1.65rem, 3vw, 2.6rem); line-height: 1.12; }
+.about-prose h2 + p { margin-top: 1rem; }
+.contact-list > .contact-email {
+    display: flex; align-items: center; min-width: 0;
+    border-bottom: 1px solid var(--line); padding: .65rem 0;
+    color: var(--acid); user-select: text; overflow-wrap: anywhere;
+}
+.project-card .card-tools { color: var(--muted); font-size: .78rem; margin-top: .55rem; }
+.error-page {
+    min-height: min(68vh, 580px);
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, .8fr);
+    align-items: center;
+    gap: clamp(1.25rem, 4vw, 4rem);
+    padding: clamp(1.5rem, 5vw, 5rem);
+    background: var(--ink);
+}
+.error-page h1 { font-size: clamp(5rem, 13vw, 11rem); color: var(--hot); line-height: .85; margin: .5rem 0 1rem; }
+.error-page h2 { font-size: clamp(1.8rem, 4vw, 3.1rem); text-transform: none; line-height: 1.08; margin-bottom: 1rem; }
+.error-page p { max-width: 54ch; }
+.error-art { min-width: 0; border: 1px solid var(--hot); background: var(--deep); }
+.error-art img { aspect-ratio: 4/3; object-fit: cover; }
+.error-art figcaption { padding: .55rem .75rem; color: var(--muted); font-size: .8rem; }
 @media (max-width: 700px) {
-    .hero {
-        display: grid;
-        isolation: isolate;
-        grid-template-columns: minmax(0, 1fr);
-        min-height: 0;
-    }
-
-    .hero-art {
-        position: absolute;
-        inset: 0;
-        z-index: 0;
-        aspect-ratio: auto;
-        background-color: var(--ink);
-        --hero-art-height: clamp(300px, 90vw, 450px);
-        background-size: auto var(--hero-art-height);
-        background-position: 29% top;
-    }
-
-    .hero-art::after {
-        background:
-            linear-gradient(180deg, #26060b08, #26060b25 65px, #26060b9e calc(var(--hero-art-height) * .62), var(--ink) var(--hero-art-height)),
-            linear-gradient(90deg, #180308a8 0%, #26060b45 50%, transparent 90%);
-    }
-
-    .hero-copy {
-        z-index: 1;
-        align-self: end;
-        padding: clamp(7rem, 31vw, 12rem) 1rem 1.5rem;
-    }
-
-    .hero-copy h1 {
-        font-size: clamp(3.5rem, 15.5vw, 6rem);
-        line-height: .88;
-        text-shadow: 0 2px 14px #180308b3;
-    }
-
-    .hero-copy .subtitle {
-        font-size: clamp(1.25rem, 5.3vw, 1.65rem);
-        text-shadow: 0 1px 8px var(--deep);
-    }
-
-    .hero-copy p {
-        max-width: 38ch;
-    }
-
-    .hero-copy .actions {
-        gap: .5rem;
-    }
-
-    .hero-copy .actions .btn {
-        justify-content: center;
-        flex: 1 1 auto;
-    }
-
-    .project-card .media img {
-        aspect-ratio: 16 / 9;
-    }
+    .error-page { grid-template-columns: minmax(0, 1fr); min-height: 0; }
+    .error-art img { aspect-ratio: 16/9; }
 }

@@ -23,10 +23,12 @@ featured: true
 disciplines:
 - Programming
 - Technical Design
-focus: 'Recreating the behaviour of Counter-Strike: Source movement, including air
-  control and surf ramps.'
-technical: The controller uses MOTION_MODE_FLOATING and manual surface classification
-  using collision normals, alongside wish-direction acceleration.
+focus: Air control and surf behaviour are important because movement in Source depends on how the player
+  approaches and leaves a surface. The objective is to reproduce that responsiveness rather than simply
+  match a running speed.
+technical: The controller uses Godot’s `MOTION_MODE_FLOATING` and classifies surfaces manually using collision
+  normals. Wish-direction acceleration provides a separate way of handling input-driven acceleration.
+  Together, these systems are used to explore the distinction between air movement and contact with surfaces.
 profile_link: true
 ---
-<p>A movement controller with wish-direction acceleration, air strafing, bunny hopping and surf ramp behaviour. The implementation uses MOTION_MODE_FLOATING and classifies surfaces manually using collision normals.</p>
+<p>This project isolates the movement controller from Counter-Strike: Source rather than attempting to recreate the whole game. The focus is the player controller, particularly movement in the air and across sloped surfaces.</p>

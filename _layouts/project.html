@@ -25,7 +25,7 @@ layout: default
 <nav class="section project-tabs" aria-label="Project sections">
     <a class="btn" href="#overview">Overview</a>
     <a class="btn" href="#design">Design</a>
-    <a class="btn" href="#technical">Technical</a>
+    {% if page.technical %}<a class="btn" href="#technical">Technical</a>{% endif %}
     {% if page.gallery %}<a class="btn" href="#gallery">Gallery</a>{% endif %}
     <a class="btn" href="#devlog">Development log</a>
 </nav>
@@ -43,10 +43,12 @@ layout: default
     <div class="section-head"><h2>Design focus</h2></div>
     <div class="detail-copy prose">{{ page.focus | markdownify }}</div>
 </section>
+{% if page.technical %}
 <section class="section" id="technical">
     <div class="section-head"><h2>Technical overview</h2></div>
     <div class="detail-copy prose">{{ page.technical | markdownify }}</div>
 </section>
+{% endif %}
 {% if page.gallery %}
 <section class="section" id="gallery">
     <div class="section-head"><h2>Gallery</h2></div>
@@ -65,7 +67,6 @@ layout: default
 {% endif %}
 <section class="section" id="devlog">
     <div class="section-head"><h2>Development log</h2></div>
-    <p class="space-below">Updates, experiments and design or technical notes from this project.</p>
     {% assign entry_count = 0 %}
     <div class="journal-list">
         {% for post in site.posts %}
