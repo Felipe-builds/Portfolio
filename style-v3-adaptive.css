@@ -1752,7 +1752,8 @@ footer a {
 }
 .about-content .about-disclosure > .about-prose {
     box-sizing: border-box;
-    max-width: calc(78ch + 2 * clamp(.9rem, 2vw, 1.5rem));
+    max-width: none;
+    width: 100%;
     padding: clamp(.9rem, 2vw, 1.5rem);
 }
 @media (max-width: 700px) {
@@ -1769,3 +1770,43 @@ footer a {
         transition: none;
     }
 }
+
+/* Keep the accordion heading and panels on the same readable measure.
+   The expanded copy now uses the full padded panel width. */
+.about-content .about-stories-head,
+.about-content .about-stories-list {
+    width: 100%;
+    max-width: 110ch;
+    margin-inline: auto;
+}
+.contact-list > a.contact-email {
+    gap: .75rem;
+    justify-content: space-between;
+}
+.contact-email > span { flex: 0 0 auto; }
+
+/* Localisation: two clearly labelled translation directions. */
+.localisation-samples .sample-group + .sample-group {
+    margin-top: clamp(1.5rem, 3vw, 2.75rem);
+}
+.localisation-samples .sample-group-heading {
+    margin: 0 0 .9rem;
+    line-height: 1.15;
+}
+.localisation-samples .sample-context {
+    color: var(--muted);
+    margin-bottom: .75rem;
+}
+.localisation-samples .sample-note {
+    color: var(--muted);
+    max-width: 85ch;
+    margin: .75rem 0 1.4rem;
+}
+.localisation-samples .translation summary > div { min-width: 0; }
+.localisation-samples .translation .reason { max-width: 110ch; }
+.localisation-samples .translation .string-count {
+    color: var(--muted);
+    font-size: .8rem;
+    margin-top: .8rem;
+}
+.localisation-samples .translation summary:focus-visible { outline-offset: -3px; }

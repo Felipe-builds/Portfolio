@@ -32,93 +32,192 @@ permalink: /localisation.html
         </div>
     </div>
 </section>
-<section class="section">
+<section class="section localisation-samples">
     <div class="section-head">
         <h2>Translation breakdown</h2>
-        <span class="meta">05 samples</span>
+        <span class="meta">10 samples</span>
     </div>
-    <p class="space-below">Select a string to see its reasoning and alternative translations.</p>
-    <div class="translations">
-        <details class="translation" id="translation-1">
-            <summary>
-                <div><span class="lang">EN / Gaming convention</span>New Best Time!</div>
-                <div lang="pt-PT"><span class="lang">PT-PT</span>Novo Recorde!</div>
-            </summary>
-            <div class="reason">
-                <h3>Why this translation</h3>
-                <p>Recorde is familiar leaderboard vocabulary, rather than a word-for-word rendering of best time.</p>
-                <p class="small">Characters: EN 14 / PT 13 (including spaces)</p>
-                <h3 class="space-above">Alternatives considered</h3>
-                <ul>
-                    <li>Novo Melhor Tempo! — literal but less natural in a game.</li>
-                    <li>Recorde Batido! — more punchy, but changes the emphasis.</li>
-                </ul>
-            </div>
-        </details>
-        <details class="translation" id="translation-2">
-            <summary>
-                <div><span class="lang">EN / Input prompts</span>Press [E] to pick up weapon</div>
-                <div lang="pt-PT"><span class="lang">PT-PT</span>Pressiona [E] para apanhar a arma</div>
-            </summary>
-            <div class="reason">
-                <h3>Why this translation</h3>
-                <p>The key glyph is kept unchanged. Apanhar is suited to European Portuguese and the informal prompt matches an arcade game.</p>
-                <p class="small">Characters: EN 27 / PT 33 (including spaces)</p>
-                <h3 class="space-above">Alternatives considered</h3>
-                <ul>
-                    <li>Pressiona [E] para pegar a arma — Brazilian Portuguese variant.</li>
-                    <li>Prima [E] para apanhar a arma — more formal register.</li>
-                </ul>
-            </div>
-        </details>
-        <details class="translation" id="translation-3">
-            <summary>
-                <div><span class="lang">EN / Tone &amp; register</span>You died. Respawning in 3...</div>
-                <div lang="pt-PT"><span class="lang">PT-PT</span>Morreste. A reaparecer em 3...</div>
-            </summary>
-            <div class="reason">
-                <h3>Why this translation</h3>
-                <p>The short, flat tone is retained for a fast-paced shooter. The progressive construction reads naturally in context.</p>
-                <p class="small">Characters: EN 28 / PT 30 (including spaces)</p>
-                <h3 class="space-above">Alternatives considered</h3>
-                <ul>
-                    <li>Morreste. Vais reaparecer em 3... — longer future-tense construction.</li>
-                </ul>
-            </div>
-        </details>
-        <details class="translation" id="translation-4">
-            <summary>
-                <div><span class="lang">EN / Character limit</span>Are you sure you want to quit?</div>
-                <div lang="pt-PT"><span class="lang">PT-PT</span>Sair do jogo?</div>
-            </summary>
-            <div class="reason">
-                <h3>Why this translation</h3>
-                <p>A compact confirmation preserves the intent and reduces the space needed in a fixed-width interface.</p>
-                <p class="small">Characters: EN 30 / PT 13 (including spaces)</p>
-                <h3 class="space-above">Alternatives considered</h3>
-                <ul>
-                    <li>Tens a certeza que queres sair? — fuller translation.</li>
-                    <li>Confirmar saída? — compact but more system-like.</li>
-                </ul>
-            </div>
-        </details>
-        <details class="translation" id="translation-5">
-            <summary>
-                <div><span class="lang">EN / Idiom</span>Nice shot, hotshot.</div>
-                <div lang="pt-PT"><span class="lang">PT-PT</span>Bom tiro, campeão.</div>
-            </summary>
-            <div class="reason">
-                <h3>Why this translation</h3>
-                <p>Campeão retains the lightly teasing tone without translating hotshot literally.</p>
-                <p class="small">Characters: EN 19 / PT 18 (including spaces)</p>
-                <h3 class="space-above">Alternatives considered</h3>
-                <ul>
-                    <li>Bom tiro, atirador de elite — too serious.</li>
-                    <li>Bom tiro, craque — another plausible option.</li>
-                </ul>
-            </div>
-        </details>
-    </div>
+    <p>Independent practice examples in both translation directions, illustrating the decisions behind game localisation. Select a sample to see its context, rationale and alternatives.</p>
+    <p class="sample-note small">Character counts include spaces and punctuation (and literal placeholder tokens where present). They indicate text expansion or contraction, not rendered width; interface fit must be tested in context.</p>
+    <section class="sample-group" aria-labelledby="samples-en-gb">
+        <h3 class="sample-group-heading" id="samples-en-gb">English to European Portuguese</h3>
+        <div class="translations">
+            <details class="translation" id="translation-1">
+                <summary>
+                    <div><span class="lang">EN-GB / Gaming convention</span><span lang="en-GB">New Best Time!</span></div>
+                    <div><span class="lang">PT-PT / Target</span><span lang="pt-PT">Novo Recorde!</span></div>
+                </summary>
+                <div class="reason">
+                    <p class="sample-context small">Context: Leaderboard / notification</p>
+                    <h3>Why this translation</h3>
+                    <p>Recorde is familiar leaderboard vocabulary, rather than a word-for-word rendering of best time. The notification is assumed to refer to a new personal time record.</p>
+                    <p class="string-count">Characters: EN-GB 14 / PT-PT 13 (-1, -7%)</p>
+                    <h3 class="space-above">Alternatives considered</h3>
+                    <ul>
+                        <li>Novo Melhor Tempo! — literal but less natural in a game.</li>
+                        <li>Recorde Batido! — more punchy, but changes the emphasis.</li>
+                    </ul>
+                </div>
+            </details>
+            <details class="translation" id="translation-2">
+                <summary>
+                    <div><span class="lang">EN-GB / Input prompts</span><span lang="en-GB">Press [E] to pick up weapon</span></div>
+                    <div><span class="lang">PT-PT / Target</span><span lang="pt-PT">Pressiona [E] para apanhar a arma</span></div>
+                </summary>
+                <div class="reason">
+                    <p class="sample-context small">Context: FPS / interaction prompt</p>
+                    <h3>Why this translation</h3>
+                    <p>The key glyph is kept unchanged. Apanhar is suited to European Portuguese and the informal prompt matches an arcade game. The Portuguese string expands, so the prompt needs to be checked in the actual HUD.</p>
+                    <p class="string-count">Characters: EN-GB 27 / PT-PT 33 (+6, +22%)</p>
+                    <h3 class="space-above">Alternatives considered</h3>
+                    <ul>
+                        <li>Pressione [E] para pegar a arma — Brazilian Portuguese wording, not the target locale.</li>
+                        <li>Prima [E] para apanhar a arma — more formal register.</li>
+                    </ul>
+                </div>
+            </details>
+            <details class="translation" id="translation-3">
+                <summary>
+                    <div><span class="lang">EN-GB / Tone &amp; register</span><span lang="en-GB">You died. Respawning in 3...</span></div>
+                    <div><span class="lang">PT-PT / Target</span><span lang="pt-PT">Morreste. A reaparecer em 3...</span></div>
+                </summary>
+                <div class="reason">
+                    <p class="sample-context small">Context: FPS / respawn countdown</p>
+                    <h3>Why this translation</h3>
+                    <p>The short, flat tone is retained for a fast-paced shooter. The progressive construction reads naturally in context. In a real implementation the countdown should be supplied dynamically; the example shows the rendered text.</p>
+                    <p class="string-count">Characters: EN-GB 28 / PT-PT 30 (+2, +7%)</p>
+                    <h3 class="space-above">Alternatives considered</h3>
+                    <ul>
+                        <li>Morreste. Vais reaparecer em 3... — longer future-tense construction.</li>
+                    </ul>
+                </div>
+            </details>
+            <details class="translation" id="translation-4">
+                <summary>
+                    <div><span class="lang">EN-GB / Character limit</span><span lang="en-GB">Are you sure you want to quit?</span></div>
+                    <div><span class="lang">PT-PT / Target</span><span lang="pt-PT">Sair do jogo?</span></div>
+                </summary>
+                <div class="reason">
+                    <p class="sample-context small">Context: Quit confirmation / fixed-width UI</p>
+                    <h3>Why this translation</h3>
+                    <p>A compact confirmation preserves the intent and reduces the space needed in a fixed-width interface. This assumes the dialog has separate confirm and cancel controls and refers to leaving the game.</p>
+                    <p class="string-count">Characters: EN-GB 30 / PT-PT 13 (-17, -57%)</p>
+                    <h3 class="space-above">Alternatives considered</h3>
+                    <ul>
+                        <li>Tens a certeza de que queres sair? — fuller translation.</li>
+                        <li>Confirmar saída? — compact but more system-like.</li>
+                    </ul>
+                </div>
+            </details>
+            <details class="translation" id="translation-5">
+                <summary>
+                    <div><span class="lang">EN-GB / Idiom</span><span lang="en-GB">Nice shot, hotshot.</span></div>
+                    <div><span class="lang">PT-PT / Target</span><span lang="pt-PT">Bom tiro, campeão.</span></div>
+                </summary>
+                <div class="reason">
+                    <p class="sample-context small">Context: Character dialogue / playful banter</p>
+                    <h3>Why this translation</h3>
+                    <p>Campeão retains the lightly teasing tone without translating hotshot literally.</p>
+                    <p class="string-count">Characters: EN-GB 19 / PT-PT 18 (-1, -5%)</p>
+                    <h3 class="space-above">Alternatives considered</h3>
+                    <ul>
+                        <li>Bom tiro, atirador de elite — too serious.</li>
+                        <li>Bom tiro, craque — another plausible option.</li>
+                    </ul>
+                </div>
+            </details>
+        </div>
+    </section>
+    <section class="sample-group" aria-labelledby="samples-pt-pt">
+        <h3 class="sample-group-heading" id="samples-pt-pt">European Portuguese to English</h3>
+        <div class="translations">
+            <details class="translation" id="translation-6">
+                <summary>
+                    <div><span class="lang">PT-PT / UI / text contraction</span><span lang="pt-PT">Guardar alterações</span></div>
+                    <div><span class="lang">EN-GB / Target</span><span lang="en-GB">Save changes</span></div>
+                </summary>
+                <div class="reason">
+                    <p class="sample-context small">Context: Settings menu / confirmation button</p>
+                    <h3>Why this translation</h3>
+                    <p>Save changes is the familiar English UI convention. It is shorter than the Portuguese label without losing the action or its object. A compact button can benefit from that difference, but the final fit must still be checked in the chosen font.</p>
+                    <p class="string-count">Characters: PT-PT 18 / EN-GB 12 (-6, -33%)</p>
+                    <h3 class="space-above">Alternatives considered</h3>
+                    <ul>
+                        <li>Save — shorter, but less explicit when several actions appear together.</li>
+                        <li>Apply changes — appropriate if the changes take effect without being saved permanently.</li>
+                    </ul>
+                </div>
+            </details>
+            <details class="translation" id="translation-7">
+                <summary>
+                    <div><span class="lang">PT-PT / Dialogue / idiomatic adaptation</span><span lang="pt-PT">Estás feito ao bife.</span></div>
+                    <div><span class="lang">EN-GB / Target</span><span lang="en-GB">You’re in for it now.</span></div>
+                </summary>
+                <div class="reason">
+                    <p class="sample-context small">Context: Informal dialogue / a character warning another of trouble</p>
+                    <h3>Why this translation</h3>
+                    <p>The Portuguese idiom signals that someone is in trouble; its literal reference to steak is not important to the scene. The English version preserves the warning and colloquial tone without introducing an unrelated food joke.</p>
+                    <p class="string-count">Characters: PT-PT 20 / EN-GB 21 (+1, +5%)</p>
+                    <h3 class="space-above">Alternatives considered</h3>
+                    <ul>
+                        <li>You’re screwed. — more blunt; suitable for a character with a stronger register.</li>
+                        <li>You’re in trouble. — accurate but flatter and less conversational.</li>
+                    </ul>
+                </div>
+            </details>
+            <details class="translation" id="translation-8">
+                <summary>
+                    <div><span class="lang">PT-PT / Dialogue / text expansion</span><span lang="pt-PT">Aguenta!</span></div>
+                    <div><span class="lang">EN-GB / Target</span><span lang="en-GB">Hang in there!</span></div>
+                </summary>
+                <div class="reason">
+                    <p class="sample-context small">Context: Companion dialogue / encouraging an injured ally</p>
+                    <h3>Why this translation</h3>
+                    <p>Aguenta is a compact imperative. Hang in there is a natural English expression of encouragement in this context, even though it takes more space. Subtitle timing and width should be tested against the longer target. If the context were an instruction to hold a position, the translation would need to change.</p>
+                    <p class="string-count">Characters: PT-PT 8 / EN-GB 14 (+6, +75%)</p>
+                    <h3 class="space-above">Alternatives considered</h3>
+                    <ul>
+                        <li>Hold on! — shorter, but could imply waiting rather than enduring.</li>
+                        <li>Stay with me! — stronger emotional urgency, suitable for a more desperate scene.</li>
+                    </ul>
+                </div>
+            </details>
+            <details class="translation" id="translation-9">
+                <summary>
+                    <div><span class="lang">PT-PT / Dynamic strings / localisation QA</span><span lang="pt-PT">{player} encontrou {count} moedas.</span></div>
+                    <div><span class="lang">EN-GB / Target</span><span lang="en-GB">{player} found {count} coins.</span></div>
+                </summary>
+                <div class="reason">
+                    <p class="sample-context small">Context: Loot notification / named player and variable item count (plural form)</p>
+                    <h3>Why this translation</h3>
+                    <p>The placeholder names are preserved exactly, so the game can substitute the player name and quantity at runtime. English word order is natural without moving or renaming the tokens. A plural-aware implementation must also provide the singular form: “{player} encontrou {count} moeda.” → “{player} found {count} coin.” Test singular, plural, long names and the actual substituted text in the interface.</p>
+                    <p class="string-count">Characters: PT-PT 34 / EN-GB 29 (-5, -15%)</p>
+                    <h3 class="space-above">Alternatives considered</h3>
+                    <ul>
+                        <li>{player} picked up {count} coins. — appropriate if the event specifically represents collecting rather than discovering loot.</li>
+                        <li>{count} coins found by {player}. — possible for a log entry, but less direct as a notification.</li>
+                    </ul>
+                </div>
+            </details>
+            <details class="translation" id="translation-10">
+                <summary>
+                    <div><span class="lang">PT-PT / Narrative / literary register</span><span lang="pt-PT">A aldeia dormia, mas o farol continuava aceso.</span></div>
+                    <div><span class="lang">EN-GB / Target</span><span lang="en-GB">The village slept, but the lighthouse still shone.</span></div>
+                </summary>
+                <div class="reason">
+                    <p class="sample-context small">Context: Narrative text / a quiet coastal village at night</p>
+                    <h3>Why this translation</h3>
+                    <p>The source personifies the village and contrasts its stillness with the lighthouse. Retaining that image and using still shone gives the English sentence a similar cadence without forcing a word-for-word rendering of continuava aceso.</p>
+                    <p class="string-count">Characters: PT-PT 46 / EN-GB 50 (+4, +9%)</p>
+                    <h3 class="space-above">Alternatives considered</h3>
+                    <ul>
+                        <li>The village was asleep, but the lighthouse was still lit. — accurate and more neutral.</li>
+                        <li>The village slept, but the lighthouse kept shining. — natural, with a slightly more active rhythm.</li>
+                    </ul>
+                </div>
+            </details>
+        </div>
+    </section>
 </section>
 <section class="section">
     <div class="section-head">
@@ -127,7 +226,9 @@ permalink: /localisation.html
     <ul class="skill-list">
         <li>Godot TranslationServer / CSV</li>
         <li>String tables and keys</li>
-        <li>Character limits</li>
+        <li>Character limits and text expansion</li>
+        <li>Placeholder preservation and plural forms</li>
+        <li>In-context localisation QA</li>
         <li>Context-first translation</li>
         <li>Tone and register</li>
         <li>Git-based file handoff</li>

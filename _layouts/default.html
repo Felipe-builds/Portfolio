@@ -8,8 +8,8 @@
     <meta name="theme-color" content="#26060b">
     {% if page.noindex %}<meta name="robots" content="noindex, follow">{% else %}
     <link rel="canonical" href="{{ page.canonical | default: page.url | absolute_url }}">{% endif %}
-    <link rel="icon" href="{{ '/favicon.svg' | relative_url }}" type="image/svg+xml">
-    <link rel="stylesheet" href="{{ '/style-v3-adaptive.css' | relative_url }}">
+    <link rel="icon" href="{{ '/favicon.svg' | relative_url }}?v=4" type="image/svg+xml">
+    <link rel="stylesheet" href="{{ '/style-v3-adaptive.css' | relative_url }}?v=4">
     {% feed_meta %}
     <script defer src="{{ '/script.js' | relative_url }}?v=3"></script>
     {% if page.nav == 'about' %}
