@@ -1636,3 +1636,136 @@ footer a {
     .error-page { grid-template-columns: minmax(0, 1fr); min-height: 0; }
     .error-art img { aspect-ratio: 16/9; }
 }
+
+/* About page: restore portfolio overview and use an editorial reading layout. */
+.about-content .about-intro .split {
+    align-items: start;
+}
+.about-content .about-prose {
+    width: 100%;
+    margin-inline: 0;
+}
+.about-content .about-background {
+    min-width: 0;
+}
+.about-content .section-head h2 {
+    text-transform: none;
+    font-size: clamp(1.65rem, 3vw, 2.6rem);
+    line-height: 1.12;
+}
+.about-content .about-interests .tags {
+    margin-top: 0;
+}
+.about-content #skills .skill-list {
+    margin-top: 0;
+}
+@media (min-width: 901px) {
+    .about-content .about-intro .split {
+        grid-template-columns: minmax(0, 1.4fr) minmax(0, .85fr);
+    }
+    .about-content #skills .skill-list {
+        columns: 3;
+    }
+}
+@media (max-width: 700px) {
+    .about-content #skills .skill-list {
+        columns: 1;
+    }
+}
+
+/* About page: native, independently expandable personal stories. */
+.about-content .about-stories-head {
+    flex-wrap: wrap;
+}
+.about-content .about-stories-head::after {
+    order: 1;
+    min-width: 1rem;
+}
+.about-content .about-toggle-all {
+    order: 2;
+    flex-shrink: 0;
+}
+.about-content .about-toggle-all[hidden] {
+    display: none;
+}
+.about-content .about-stories-list {
+    display: grid;
+    gap: .65rem;
+}
+.about-content .about-disclosure {
+    border: 1px solid var(--line);
+    background: var(--ink);
+    min-width: 0;
+}
+.about-content .about-disclosure > summary {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 1rem;
+    padding: clamp(.9rem, 2vw, 1.35rem);
+    cursor: pointer;
+    list-style: none;
+    min-height: 44px;
+    transition: background-color .15s ease;
+}
+.about-content .about-disclosure > summary::-webkit-details-marker {
+    display: none;
+}
+.about-content .about-disclosure > summary::marker {
+    content: "";
+}
+.about-content .about-disclosure > summary::after {
+    content: "+";
+    font-family: var(--mono);
+    font-size: 1.65rem;
+    line-height: 1;
+    color: var(--acid);
+}
+.about-content .about-disclosure[open] > summary::after {
+    content: "−";
+}
+.about-content .about-disclosure > summary:hover,
+.about-content .about-disclosure[open] > summary {
+    background: var(--panel);
+}
+.about-content .about-disclosure[open] > summary {
+    border-bottom: 1px solid var(--line);
+}
+.about-content .about-disclosure > summary:focus-visible {
+    outline-offset: -4px;
+}
+.about-content .about-disclosure-title {
+    display: block;
+    font-size: clamp(1.5rem, 2.6vw, 2.2rem);
+    line-height: 1.12;
+}
+.about-content .about-disclosure-subtitle {
+    display: block;
+    margin-top: .4rem;
+    font-family: var(--mono);
+    font-size: .85rem;
+    line-height: 1.45;
+    font-style: normal;
+    font-weight: 400;
+    letter-spacing: normal;
+    color: var(--muted);
+}
+.about-content .about-disclosure > .about-prose {
+    box-sizing: border-box;
+    max-width: calc(78ch + 2 * clamp(.9rem, 2vw, 1.5rem));
+    padding: clamp(.9rem, 2vw, 1.5rem);
+}
+@media (max-width: 700px) {
+    .about-content .about-stories-head::after {
+        display: none;
+    }
+    .about-content .about-stories-head {
+        justify-content: space-between;
+        align-items: center;
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    .about-content .about-disclosure > summary {
+        transition: none;
+    }
+}

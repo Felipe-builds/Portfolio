@@ -9,17 +9,73 @@ permalink: /about.html
     <h1>About me.</h1>
 </header>
 <article class="about-content" id="person">
-<section class="section">
-    <div class="about-prose">
-        <p>I'm Felipe Franco da Costa, although Felipe Costa is a little less of a mouthful.</p>
-        <p>I'm based in Yorkshire, England, and currently in my second year studying Games Development at Leeds City College. I'm interested in computer science, programming, game design and ludology, particularly in understanding games from both a technical and creative perspective.</p>
-        <p>If you've spent any time exploring this website, you've probably gathered that I'm quite interested in video games and code. But since there's an entire website dedicated to that already, I figured this page could be a little more about me.</p>
-        <p>Believe it or not, I do occasionally go outside.</p>
+<section class="section about-intro">
+    <div class="split">
+        <div class="about-prose">
+            <p>I'm Felipe Franco da Costa, although Felipe Costa is a little less of a mouthful.</p>
+            <p>I'm based in Yorkshire, England, and currently in my second year studying Games Development at Leeds City College. I'm interested in computer science, programming, game design and ludology, particularly in understanding games from both a technical and creative perspective.</p>
+            <p>If you've spent any time exploring this website, you've probably gathered that I'm quite interested in video games and code. But since there's an entire website dedicated to that already, I figured this page could be a little more about me.</p>
+            <p>Believe it or not, I do occasionally go outside.</p>
+        </div>
+        <div class="panel texture about-background">
+            <h3>Background</h3>
+            <p>Yorkshire, England<br>Games Development / Level 3<br>Leeds City College<br>Primary engine / Godot 4</p>
+            <div class="actions">
+                <a class="btn primary" href="{{ '/projects.html' | relative_url }}">View my work <span aria-hidden="true">↗</span></a>
+            </div>
+        </div>
     </div>
 </section>
-<section class="section">
-    <div class="about-prose">
-        <h2>Away from the computer.</h2>
+<section class="section about-interests">
+    <div class="section-head">
+        <h2>Interests.</h2>
+    </div>
+    <div class="tags">
+        <span>Game design</span>
+        <span>Game analysis</span>
+        <span>Ludology</span>
+        <span>Fencing</span>
+        <span>Photography</span>
+        <span>Fashion</span>
+        <span>Physics</span>
+        <span>Programming</span>
+        <span>Computer science</span>
+        <span>Languages</span>
+        <span>Localisation</span>
+    </div>
+</section>
+
+<section class="section" id="skills">
+    <div class="section-head">
+        <h2>Toolkit.</h2>
+    </div>
+    <ul class="skill-list">
+        <li>Godot 4</li>
+        <li>GDScript</li>
+        <li>Unreal Engine 5.4</li>
+        <li>Blueprints / visual scripting</li>
+        <li>FPS game design</li>
+        <li>Physics systems</li>
+        <li>Modular weapon systems</li>
+        <li>Git &amp; GitHub</li>
+        <li>Level design</li>
+        <li>HTML &amp; CSS</li>
+        <li>JavaScript</li>
+        <li>Python</li>
+    </ul>
+</section>
+
+<section class="section about-stories" aria-labelledby="about-stories-title">
+    <div class="section-head about-stories-head">
+        <h2 id="about-stories-title">A little more about me.</h2>
+        <button type="button" class="btn about-toggle-all" aria-controls="about-stories-list" hidden>Expand all</button>
+    </div>
+    <div class="about-stories-list" id="about-stories-list">
+        <details class="about-disclosure" id="fencing">
+            <summary>
+                <h3><span class="about-disclosure-title">Away from the computer.</span><span class="about-disclosure-subtitle">Fencing, swords and socially acceptable stabbing.</span></h3>
+            </summary>
+            <div class="about-prose">
         <p>I'm a guy, and like any guy, I think swords are ridiculously cool. Naturally, at some point, I decided that merely appreciating swords wasn't quite enough and that I ought to have a go at using one.</p>
         <p>I'd originally set my sights on Historical European Martial Arts (HEMA), but being under 18 rather inconveniently got in the way. I took up fencing instead, figuring it'd give me a head start whenever I got around to HEMA.</p>
         <p>Fast-forward about a year, and I'm still fencing épée. I'd love to tell you that I'm meticulously analysing my opponent and anticipating their every move, but that would be giving me rather too much credit. I'm much more of an instinctive fencer.</p>
@@ -27,11 +83,13 @@ permalink: /about.html
         <p>Whilst I still want to give HEMA a go, I've grown quite fond of fencing in its own right. Sword fighting is fun, and that's really all there is to it. Besides, how often do you get a socially acceptable excuse to stab people with a sword?</p>
         <p>Some people pay to lift heavy objects in a gym. I pay for the privilege of being stabbed.</p>
         <p>Lovely sport, fencing.</p>
-    </div>
-</section>
-<section class="section">
-    <div class="about-prose">
-        <h2>A slightly different ambition.</h2>
+            </div>
+        </details>
+        <details class="about-disclosure" id="fashion">
+            <summary>
+                <h3><span class="about-disclosure-title">A slightly different ambition.</span><span class="about-disclosure-subtitle">Fashion, modelling and photography.</span></h3>
+            </summary>
+            <div class="about-prose">
         <p>I've always liked clothes, although my younger self did a remarkably good job of concealing that fact. There was a period of my life when I genuinely thought a bright red hoodie and grey joggers constituted an outfit.</p>
         <p>I was allowed out in public like that.</p>
         <p>Thankfully, no photographic evidence exists.</p>
@@ -43,11 +101,13 @@ permalink: /about.html
         <p>And before you ask, no, I'm not linking it here. I'll leave that to your investigative abilities.</p>
         <p>It's become a creative outlet I genuinely enjoy, and I'm looking forward to seeing how my style continues to evolve.</p>
         <p>Preferably without another red hoodie phase.</p>
-    </div>
-</section>
-<section class="section">
-    <div class="about-prose">
-        <h2>A few languages, too.</h2>
+            </div>
+        </details>
+        <details class="about-disclosure" id="languages">
+            <summary>
+                <h3><span class="about-disclosure-title">A few languages, too.</span><span class="about-disclosure-subtitle">Portuguese, English, French and localisation.</span></h3>
+            </summary>
+            <div class="about-prose">
         <p>I'm incredibly proud of my Brazilian heritage, and a large part of that comes from being able to speak Portuguese. There's something particularly comforting about speaking my native language, and whenever I find someone who speaks Portuguese, I'll almost immediately abandon English.</p>
         <p>Of course, being Brazilian also has its advantages with the ladies, but I assure you my cultural pride is entirely genuine.</p>
         <p>Having lived in England for the past decade, I've become considerably more articulate in English than in Portuguese. Nevertheless, Portuguese remains my native language, and I wouldn't trade the ability to speak it for anything.</p>
@@ -60,11 +120,13 @@ permalink: /about.html
         <p>There's nothing quite as humbling as asking someone how to say something in your own native language.</p>
         <p>I'd also quite like to put my linguistic abilities to professional use through localisation, combining an existing ability with an industry I'm genuinely passionate about.</p>
         <p>Which, rather conveniently, brings me to video games.</p>
-    </div>
-</section>
-<section class="section">
-    <div class="about-prose">
-        <h2>Games, naturally.</h2>
+            </div>
+        </details>
+        <details class="about-disclosure" id="games">
+            <summary>
+                <h3><span class="about-disclosure-title">Games, naturally.</span><span class="about-disclosure-subtitle">Game development, ludology and rather modest ambitions.</span></h3>
+            </summary>
+            <div class="about-prose">
         <p>I imagine this section comes as a tremendous surprise to absolutely nobody.</p>
         <p>I was a fairly solitary child growing up, and video games provided me with countless hours of entertainment, companionship and enjoyment.</p>
         <p>You'll be pleased to know that I've since discovered the wonders of human interaction.</p>
@@ -81,11 +143,13 @@ permalink: /about.html
         <p>Essentially, I want to make great games and be a great person.</p>
         <p>The modesty you've undoubtedly come to expect from me continues to shine through.</p>
         <p>In all seriousness, I'd love to leave behind something worth remembering. It's an ambition I'm more than happy to dedicate myself to.</p>
-    </div>
-</section>
-<section class="section">
-    <div class="about-prose">
-        <h2>This peculiar little website.</h2>
+            </div>
+        </details>
+        <details class="about-disclosure" id="website">
+            <summary>
+                <h3><span class="about-disclosure-title">This peculiar little website.</span><span class="about-disclosure-subtitle">Creative identity and the influence of Cruelty Squad.</span></h3>
+            </summary>
+            <div class="about-prose">
         <p>You may have noticed that this website looks a little different from your conventional professional portfolio. That's very much intentional.</p>
         <p>Its primary visual inspiration is Cruelty Squad, a game with a rather extraordinary approach to visual design and a seemingly personal vendetta against conventional aesthetics.</p>
         <p>If you've played Cruelty Squad, this probably explains quite a lot. If you haven't, I imagine you've got a few questions.</p>
@@ -96,6 +160,30 @@ permalink: /about.html
         <p>Whether that impression is admiration or mild confusion is, of course, entirely up to you.</p>
         <p>If you've made it this far, you now know considerably more about me than you probably intended to. Nevertheless, I genuinely appreciate you taking the time to get to know me.</p>
         <p>And if you originally came here to look at my work, I promise there is some.</p>
+            </div>
+        </details>
     </div>
 </section>
+<script>
+(function () {
+    const group = document.querySelector('.about-stories');
+    if (!group) return;
+    const panels = Array.from(group.querySelectorAll('.about-disclosure'));
+    const button = group.querySelector('.about-toggle-all');
+    if (!panels.length || !button) return;
+
+    function updateLabel() {
+        button.textContent = panels.every(panel => panel.open) ? 'Collapse all' : 'Expand all';
+    }
+
+    button.addEventListener('click', () => {
+        const shouldOpen = !panels.every(panel => panel.open);
+        panels.forEach(panel => { panel.open = shouldOpen; });
+        updateLabel();
+    });
+    panels.forEach(panel => panel.addEventListener('toggle', updateLabel));
+    updateLabel();
+    button.hidden = false;
+})();
+</script>
 </article>
