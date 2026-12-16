@@ -2,6 +2,7 @@
     <h1>Journal</h1>
     <p>Development logs, game design, analysis, experiments and everything in between.</p>
 </header>
+<div class="actions"><a class="btn primary" href="{{ '/journal.html' | relative_url }}" aria-current="page">All entries</a><a class="btn" href="{{ '/development-archive.html' | relative_url }}">Development archive</a></div>
 {% assign projects = site.pages | where: 'kind', 'project' | sort: 'order' %}
 <section class="section journal-archive" data-filter-region data-item-label="entry">
     {% if site.posts.size > 0 %}
